@@ -65,11 +65,11 @@ Before starting this lab, ensure you have:
 
 ---
 
-# Exercise 1: Set Up Your Development Environment
+## Exercise 1: Set Up Your Development Environment
 
 In this exercise, you'll clone Zava's MCP server codebase and set up your local development environment.
 
-## Step 1.1: Clone the Repository
+### Step 1: Clone the Repository
 
 Open your terminal and run:
 
@@ -77,8 +77,9 @@ Open your terminal and run:
 git clone https://github.com/microsoft/Ignite25-BRK319-Demos.git
 cd Ignite25-BRK319-Demos/src/DA/zava-mcp-server
 ```
+<cc-end-step lab="ica1" exercise="1" step="1" />
 
-## Step 1.2: Install Dependencies
+### Step 2: Install Dependencies
 
 Install all required packages:
 
@@ -93,7 +94,9 @@ This installs key dependencies:
 - `express` - HTTP server framework
 - `zod` - Runtime type validation
 
-## Step 1.3: Examine the Project Structure
+<cc-end-step lab="ica1" exercise="1" step="2" />
+
+### Step 3: Examine the Project Structure
 
 Explore the codebase structure, open the project in VSCode by typing and enter
 
@@ -106,16 +109,17 @@ Key directories:
 - `src/` - TypeScript source code
 - `data/` - Sample JSON data files
 
+<cc-end-step lab="ica1" exercise="1" step="3" />
 
-**✅ Checkpoint**: You have the code base ready with sample data. 
+You have the code base ready with sample data. 
 
 ---
 
-# Exercise 2: Start Zava's Local Claims Database
+## Exercise 2: Start Zava's Local Claims Database
 
 Zava uses Azure Table Storage for their claims database. In this exercise, you'll start a local emulator and load sample data.
 
-## Step 2.1: Start Azure Storage Emulator
+### Step 1: Start Azure Storage Emulator
 
 In **Terminal 1**, start the Azurite emulator:
 
@@ -131,8 +135,9 @@ Azurite Table service is starting at http://127.0.0.1:10002
 ```
 
 **Keep this terminal running** - it's your local database server.
+<cc-end-step lab="ica1" exercise="2" step="1" />
 
-## Step 2.2: Load Sample Claims Data
+### Step 2: Load Sample Claims Data
 
 In **Terminal 2**, initialize Zava's sample data:
 
@@ -147,7 +152,9 @@ This loads realistic data including:
 - **Inspections**: Scheduled and completed inspection tasks
 - **Inspectors**: Available field inspectors with specialties
 
-## Step 2.3: Verify Data Loading
+<cc-end-step lab="ica1" exercise="2" step="2" />
+
+## Step 3: Verify Data Loading
 
 Check the console output. You should see:
 ```
@@ -189,17 +196,18 @@ Check the console output. You should see:
 ✨ All tables initialized successfully
 ```
 
-**✅ Checkpoint**: Your local claims database is now running with sample data that mirrors Zava's production environment.
+Your local claims database is now running with sample data that mirrors Zava's production environment.
+<cc-end-step lab="ica1" exercise="2" step="3" />
 
 ---
 
-# Exercise 3: Launch the MCP Server
+## Exercise 3: Launch the MCP Server
 
 Now you'll start Zava's MCP server that enables AI agents to interact with the claims system.
 
 
 
-## Step 3.1: Start the MCP Server
+### Step 1: Start the MCP Server
 
 In **Terminal 2** (keeping Azurite running in Terminal 1):
 
@@ -212,8 +220,9 @@ You should see a message as below (parts of the message):
 🚀 Zava Claims MCP HTTP Server started on 127.0.0.1:3001 
 ...
 ```
+<cc-end-step lab="ica1" exercise="3" step="1" />
 
-## Step 3.2: Test Server Health
+### Step 2: Test Server Health
 
 Open a new browser tab and visit:
 ```
@@ -226,22 +235,25 @@ You should see a JSON response confirming the server is healthy in the browser.
 {"status":"healthy","timestamp":"2025-11-11T01:46:11.618Z","service":"zava-claims-mcp-server","authentication":"No authentication"}
 ```
 
-## Step 3.3: Explore Available Endpoints
+<cc-end-step lab="ica1" exercise="3" step="2" />
+
+### Step 3.3: Explore Available Endpoints
 
 Visit these URLs to explore the API:
 - **Health Check**: `http://127.0.0.1:3001/health`
 - **API Documentation**: `http://127.0.0.1:3001/docs`
 - **MCP Tools List**: `http://127.0.0.1:3001/tools`
 
-**✅ Checkpoint**: Your MCP server is now running and ready. 
+Your MCP server is now running and ready. 
+<cc-end-step lab="ica1" exercise="3" step="3" />
 
 ---
 
-# Exercise 4: Test AI Agent Interactions
+## Exercise 4: Test AI Agent Interactions
 
 Experience how AI agents interact with Zava's claims system using the MCP Inspector tool.
 
-## Step 4.1: Launch MCP Inspector
+### Step 1: Launch MCP Inspector
 
 In **Terminal 3**, start the interactive MCP testing tool:
 
@@ -251,7 +263,9 @@ npm run inspector
 
 This opens a web interface where you can test MCP tools as if you were an AI agent.
 
-## Step 4.2: Explore Available Tools
+<cc-end-step lab="ica1" exercise="4" step="1" />
+
+### Step 2: Explore Available Tools
 
 In the MCP Inspector interface, you'll see **15 tools** available to AI agents:
 
@@ -274,7 +288,9 @@ In the MCP Inspector interface, you'll see **15 tools** available to AI agents:
 - `get_contractors` - Find contractors by specialty
 - `get_inspectors` - List available inspectors
 
-## Step 4.3: Test the "Get Claims" Tool
+<cc-end-step lab="ica1" exercise="4" step="2" />
+
+### Step 3: Test the "Get Claims" Tool
 
 1. Click on `get_claims` tool
 2. Click **"Run Tool"** (no parameters needed)
@@ -295,7 +311,9 @@ You should see claims like:
 
 ![image of mcp inspector tool interacting with zava mcp server](../../../assets/images/integrate/ICA/01-mcp-server/mcp-inspector.png)
 
-## Step 4.4: Test Creating a New Claim
+<cc-end-step lab="ica1" exercise="4" step="3" />
+
+### Step 4: Test Creating a New Claim
 
 1. Click on `create_claim` tool
 2. Fill in the form with sample data:
@@ -314,7 +332,9 @@ You should see claims like:
 3. Click **"Call Tool"**
 4. Verify the new claim was created successfully
 
-## Step 4.5: Test Smart Prompts
+<cc-end-step lab="ica1" exercise="4" step="4" />
+
+### Step 5: Test Smart Prompts
 
 1. Click on the **"Prompts"** tab
 2. Try the `damage_assessment_prompt` with:
@@ -322,18 +342,20 @@ You should see claims like:
    - **damageType**: `Roof damage`
 3. Observe how the MCP server provides contextual prompts for AI agents
 
-## Step 4.6: Set Up Public Access with Dev Tunnel
+<cc-end-step lab="ica1" exercise="4" step="5" />
+
+### Step 6: Set Up Public Access with Dev Tunnel
 
 To enable external access to your MCP server (useful for testing with cloud-based AI agents or sharing with team members), you'll use VS Code's built-in Dev Tunnel feature to create a public HTTPS endpoint.
 
-### Why Use HTTPS Instead of HTTP?
+#### Why Use HTTPS Instead of HTTP?
 
 - **Security**: HTTPS encrypts communication between AI agents and your MCP server
 - **Cloud Compatibility**: Many cloud-based AI services require HTTPS endpoints
 - **Production Readiness**: Mirrors real-world deployment scenarios where MCP servers are accessed over secure connections
 - **Cross-Origin Support**: HTTPS tunnels handle CORS (Cross-Origin Resource Sharing) better than local HTTP servers
 
-### Create a Dev Tunnel in VS Code
+#### Create a Dev Tunnel in VS Code
 
 - In VS Code's terminal panel, locate the Ports tab.
 
@@ -353,7 +375,7 @@ To enable external access to your MCP server (useful for testing with cloud-base
     ```
     Save this URL - you'll need it for the next step. We'll refer to this as <tunnel-url>.
 
-### Update Package.json with Tunnel URL
+#### Update Package.json with Tunnel URL
 
 Now update your package.json to use the tunnel URL for testing:
 
@@ -380,19 +402,20 @@ npm run inspector
 
 The MCP Inspector now opens a new browser session with a publicly accessible endpoint. Test all tools and prompts available to see how it works and brings back data. 
 
-**✅ Checkpoint**: You've successfully tested how AI agents interact with Zava's claims system through the MCP protocol and you now have a public HTTPS endpoint for your MCP server that can be accessed by external AI agents and services.
+You've successfully tested how AI agents interact with Zava's claims system through the MCP protocol and you now have a public HTTPS endpoint for your MCP server that can be accessed by external AI agents and services.
 
+<cc-end-step lab="ica1" exercise="4" step="6" />
 ---
 
-# Exercise 5: Explore the MCP Server Code (Optional but recommended)
+## Exercise 5: Explore the MCP Server Code (Optional but recommended)
 
 Understand the technical implementation that powers Zava's AI-enabled claims operations.
 
-## Step 5.1: Examine the Main MCP Server File
+### Step 1: Examine the Main MCP Server File
 
 Open `src/mcp-server-http.ts` in VS Code and explore:
 
-**Lines 160-170: MCP Server Initialization**
+**MCP Server Initialization**
 ```typescript
 const server = new Server({
   name: 'zava-claims-mcp-server',
@@ -405,7 +428,7 @@ const server = new Server({
 });
 ```
 
-**Lines 175-400: Tool Definitions**
+**Tool Definitions**
 Each tool has a name, description, and JSON schema:
 ```typescript
 {
@@ -423,8 +446,9 @@ Each tool has a name, description, and JSON schema:
   }
 }
 ```
+<cc-end-step lab="ica1" exercise="5" step="1" />
 
-## Step 5.2: Understand Tool Handlers
+### Step 2: Understand Tool Handlers
 
 Find the `CallToolRequestSchema` handler (around line 800):
 ```typescript
@@ -441,8 +465,9 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
   }
 });
 ```
+<cc-end-step lab="ica1" exercise="5" step="2" />
 
-## Step 5.3: Explore Data Layer Implementation
+### Step 3: Explore Data Layer Implementation
 
 Open `src/implementation/claimsImplementation.ts`:
 
@@ -452,8 +477,9 @@ This file contains the business logic for:
 - Updating claim status and details
 - Integrating with contractor and inspection systems
 
+<cc-end-step lab="ica1" exercise="5" step="3" />
 
-## Step 5.4: Review Sample Data Structure
+### Step 4: Review Sample Data Structure
 
 Open `data/claims.json` to understand the realistic sample data:
 - **Real-world claim scenarios**: Storm damage, water damage, fire incidents
@@ -461,13 +487,19 @@ Open `data/claims.json` to understand the realistic sample data:
 - **Detailed damage assessments**: Severity levels and damage types
 - **Workflow status tracking**: Investigation, approval, settlement stages
 
-**✅ Checkpoint**: You now understand how Zava's MCP server is architected to enable AI agent interactions.
+You now understand how Zava's MCP server is architected to enable AI agent interactions.
+
+<cc-end-step lab="ica1" exercise="5" step="4" />
 
 ---
 
 Congratulations! You've successfully built and tested Zava Insurance's MCP server that enables AI-powered claims operations locally. Select "Next" to add it into a Declarative Agent.
 
-## 🔗 Additional Resources
+<cc-next />
+
+<img src="https://m365-visitor-stats.azurewebsites.net/copilot-camp/integrate/ICA/01-mcp-server" />
+
+### 🔗 Additional Resources
 
 - **MCP Protocol Documentation**: [https://modelcontextprotocol.io/](https://modelcontextprotocol.io/)
 - **Azure Table Storage**: [Azure Documentation](https://docs.microsoft.com/en-us/azure/storage/tables/)

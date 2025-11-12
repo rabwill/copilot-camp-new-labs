@@ -50,17 +50,17 @@ Before starting this lab, ensure you have:
 
 ---
 
-# Exercise 1: Create a New Declarative Agent Project
+## Exercise 1: Create a New Declarative Agent Project
 
 In this exercise, you'll use the Microsoft 365 Agents Toolkit to create a new Declarative Agent project that will connect to Zava's claims system.
 
-## Step 1.1: Launch Microsoft 365 Agents Toolkit
+### Step 1: Create New Agent using Microsoft 365 Agents Toolkit
 
 1. Open **VS Code**
 2. Click the **Microsoft 365 Agents Toolkit** icon in the Activity Bar (left sidebar)
 3. Sign in with your Microsoft 365 developer account if prompted
 
-## Step 1.2: Create New Agent Project
+#### Create New Agent Project
 
 1. In the Agents Toolkit panel, click **"Create a New Agent/App"**
 2. Select **"Declarative Agent"** from the template options
@@ -95,7 +95,9 @@ You will be directed to the newly created project which has the file .vscode/mcp
 
 This step will populate the action manifest **ai-plugin.json** with the required functions, MCP server url etc that is needed for actions in an agent.
 
-## Step 1.3: Understand the Action manifest update from previous step
+<cc-end-step lab="ica1" exercise="1" step="1" />
+
+### Step 2: Understand the Action manifest update from previous step
 
 Open `appPackage/ai-plugin.json` and examine the structure with your chosen tools and MCP server url prepopulated:
 
@@ -116,15 +118,16 @@ Open `appPackage/ai-plugin.json` and examine the structure with your chosen tool
 }
 ```
 
-**✅ Checkpoint**: You now have a basic Declarative Agent that is connected to your MCP Server with 10 tools ready for use.
+You now have a basic Declarative Agent that is connected to your MCP Server with 10 tools ready for use.
+<cc-end-step lab="ica1" exercise="1" step="2" />
 
 ---
 
-# Exercise 2: Configure the Agent for Zava's Claims Operations
+## Exercise 2: Configure the Agent for Zava's Claims Operations
 
 Transform the basic agent into Zava's intelligent claims assistant by configuring its identity, instructions,  capabilities, and conversation starters.
 
-## Step 2.1: Update Agent Identity and Description
+### Step 1: Update Agent Identity and Description
 
 Replace the content of `appPackage/declarativeAgent.json` with Zava's configuration:
 
@@ -160,7 +163,9 @@ Replace the content of `appPackage/declarativeAgent.json` with Zava's configurat
 }
 ```
 
-## Step 2.2: Create Detailed Agent Instructions
+<cc-end-step lab="ica1" exercise="2" step="1" />
+
+### Step 2: Create Detailed Agent Instructions
 
 Update `appPackage/instruction.txt` with comprehensive instructions for the agent:
 
@@ -228,8 +233,9 @@ You are an intelligent insurance claims management assistant with access to the 
 - Provide clear explanations for complex procedures
 - Always prioritize customer service and regulatory compliance
 ```
+<cc-end-step lab="ica1" exercise="2" step="2" />
 
-## Step 2.3: Update the Teams App Manifest
+### Step 3: Update the Teams App Manifest
 
 Open `appPackage/manifest.json` and update it with Zava's branding:
 
@@ -275,16 +281,17 @@ Open `appPackage/manifest.json` and update it with Zava's branding:
 }
 ```
 
-**✅ Checkpoint**: Your agent now has a clear identity as Zava's claims assistant with comprehensive instructions.
+Your agent now has a clear identity as Zava's claims assistant with comprehensive instructions.
+<cc-end-step lab="ica1" exercise="2" step="3" />
 
 ---
 
 
-# Exercise 4: Test the Agent Integration
+## Exercise 3: Test the Agent Integration
 
 Test your Declarative Agent to ensure it can successfully communicate with the MCP server and handle claims operations.
 
-## Step 4.1: Ensure MCP Server is Running
+### Step 1: Ensure MCP Server is Running
 
 Before testing, make sure your MCP server from previous lab is still running:
 
@@ -293,7 +300,9 @@ Before testing, make sure your MCP server from previous lab is still running:
 3. Verify MCP server is running: `npm run start:mcp-http`
 4. Test the health endpoint: `curl <devtunnel url>/health`
 
-## Step 4.2: Provision the Agent
+<cc-end-step lab="ica1" exercise="3" step="1" />
+
+### Step 2: Provision the Agent
 
 In VS Code with your `zava-claims-agent` project open:
 
@@ -302,8 +311,9 @@ In VS Code with your `zava-claims-agent` project open:
 3. Select **"dev"** environment when prompted
 4. Wait for provisioning to complete - this creates the Teams app registration
 
+<cc-end-step lab="ica1" exercise="3" step="2" />
 
-## Step 4.4: Test in Microsoft 365 Copilot
+### Step 3: Test in Microsoft 365 Copilot
 
 1. Click **"Preview"** in the Agents Toolkit panel
 2. This will open Microsoft Teams with your agent available
@@ -312,7 +322,9 @@ In VS Code with your `zava-claims-agent` project open:
    - "Find all inspections for claim number CN202504991"
    - "Show me all high-priority claims and their inspection status"
 
-## Step 4.5: Test Natural Language Queries
+  <cc-end-step lab="ica1" exercise="43 step="3" />
+
+### Step 4: Test Natural Language Queries
 
 Try these natural language queries to test the agent's capabilities:
 
@@ -328,23 +340,25 @@ Try these natural language queries to test the agent's capabilities:
 5. "Create a new claim for Alice Johnson at 456 Oak Street with fire damage from yesterday"
 ```
 
-**✅ Checkpoint**: Your agent should successfully respond to natural language queries and interact with the MCP server data.
+Your agent should successfully respond to natural language queries and interact with the MCP server data.
+<cc-end-step lab="ica1" exercise="3" step="4" />
 
 ---
 
-# Exercise 5: Enhance Agent Capabilities with Adaptive Cards
+## Exercise 4: Enhance Agent Capabilities with Adaptive Cards
 
 Make the agent responses more visual and interactive by adding adaptive card templates for key scenarios.
 
-## Step 5.1: Create Adaptive Cards Directory
+### Step 1: Create Adaptive Cards Directory
 
 Create a new directory structure:
 
 ```bash
 mkdir -p appPackage/adaptiveCards
 ```
+<cc-end-step lab="ica1" exercise="4" step="1" />
 
-## Step 5.2: Create Claim Details Card Template
+### Step 2: Create Claim Details Card Template
 
 Create a file inside the newly created adaptiveCards folder called **claim.jon**
 
@@ -466,8 +480,9 @@ Copy paste the below content to the new file  `appPackage/adaptiveCards/claim.js
   ]
 }
 ```
+<cc-end-step lab="ica1" exercise="4" step="2" />
 
-## Step 5.3: Create Inspection Summary Card
+### Step 3: Create Inspection Summary Card
 
 Similarly create `appPackage/adaptiveCards/inspection.json` and paste below content: 
 
@@ -572,9 +587,12 @@ Similarly create `appPackage/adaptiveCards/inspection.json` and paste below cont
     }
   ]
 }
+
 ```
 
-## Step 5.4: Create Contractor Information Card
+<cc-end-step lab="ica1" exercise="4" step="3" />
+
+### Step 4: Create Contractor Information Card
 
 And do the same for `appPackage/adaptiveCards/contractor.json`:
 
@@ -669,20 +687,23 @@ And do the same for `appPackage/adaptiveCards/contractor.json`:
 }
 ```
 
-**✅ Checkpoint**: Your agent now has rich adaptive card templates for displaying claims, inspections, and contractor information.
+Your agent now has rich adaptive card templates for displaying claims, inspections, and contractor information.
+<cc-end-step lab="ica1" exercise="4" step="4" />
 
 ---
 
-# Exercise 6: Provision with new enhancements
+## Exercise 5: Provision with new enhancements
 
 Provision your enhanced agent and test all the integrated capabilities with the MCP server. Go to **manifest.json** file and upgrade the version from 1.0.0 to 1.0.1.
 
-## Step 6.1: Update and re-provision the Agent
+### Step 1 Update and re-provision the Agent
 
 1. In the Agents Toolkit panel, click **"Provision"** again to update your agent with the new adaptive cards
 2. Wait for it to complete
 
-## Step 6.2: Test Complete Workflows
+<cc-end-step lab="ica1" exercise="5" step="1" />
+
+### Step 2: Test Complete Workflows
 
 Test these end-to-end workflows in Microsoft 365 Copilot:
 
@@ -709,8 +730,14 @@ Test these end-to-end workflows in Microsoft 365 Copilot:
 ```
 
 
-**✅ Checkpoint**: Your complete Zava Claims Agent is now operational with full MCP server integration and rich cards.
+Your complete Zava Claims Agent is now operational with full MCP server integration and rich cards.
+
+<cc-end-step lab="ica1" exercise="5" step="2" />
 
 ---
 
 Congratulations! You've successfully created and deployed Zava Insurance's Declarative Agent that seamlessly integrates with their MCP server. Proceed "Next" to add another Declarative agent to help prepare you for multi-agent orchestration. 
+
+<cc-next />
+
+<img src="https://m365-visitor-stats.azurewebsites.net/copilot-camp/integrate/ICA/01-mcp-server" />
