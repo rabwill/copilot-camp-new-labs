@@ -715,6 +715,8 @@ Test these end-to-end workflows in Microsoft 365 Copilot:
 4. "What's the current status of all inspections for this claim?"
 ```
 
+![adaptive cards in response](../../../assets/images/integrate/ICA/01-mcp-server/adaptive-cards.png)
+
 **Workflow 2: New Claim Processing**
 ```
 1. "Create a new claim for John Doe at 123 Elm Street with hail damage from yesterday, policy POL-12345, estimated loss $8000"
