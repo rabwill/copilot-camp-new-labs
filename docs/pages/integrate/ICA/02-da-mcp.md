@@ -77,7 +77,7 @@ You will be directed to the newly created project which has the file .vscode/mcp
 - Once started you will see the number of tools and prompts available 1️⃣. 
 - Select **ATK:Fecth action from MCP** 2️⃣ to select tools you want to add to the agent. 
 
-![image ATK picking mcp tools](../../../assets/images/integrate/ICA/01-mcp-server/atk.png)
+![image ATK picking mcp tools](../../../assets/images/integrate/ICA/images/atk.png)
 
 - When you select  **ATK:Fecth action from MCP**, you will be asked to provide the action manifest, select **ai-plugin.json**.
 - Select the tools you want to add to the agent. Let's select 10 tools for now.
@@ -309,7 +309,7 @@ In VS Code with your `zava-claims-agent` project open:
 1. Open the **Microsoft 365 Agents Toolkit** panel
 2. Click **"Provision"** in the Lifecycle section
 3. Select **"dev"** environment when prompted
-4. Wait for provisioning to complete - this creates the Teams app registration
+4. Wait for provisioning to complete - this creates and uploads the agent package
 
 <cc-end-step lab="ica1" exercise="3" step="2" />
 
@@ -322,7 +322,7 @@ In VS Code with your `zava-claims-agent` project open:
    - "Find all inspections for claim number CN202504991"
    - "Show me all high-priority claims and their inspection status"
 
-  <cc-end-step lab="ica1" exercise="43 step="3" />
+  <cc-end-step lab="ica1" exercise="3" step="3" />
 
 ### Step 4: Test Natural Language Queries
 
@@ -715,7 +715,7 @@ Test these end-to-end workflows in Microsoft 365 Copilot:
 4. "What's the current status of all inspections for this claim?"
 ```
 
-![adaptive cards in response](../../../assets/images/integrate/ICA/01-mcp-server/adaptive-cards.png)
+![adaptive cards in response](../../../assets/images/integrate/ICA/images/adaptive-cards.png)
 
 **Workflow 2: New Claim Processing**
 ```
