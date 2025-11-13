@@ -95,7 +95,7 @@ You will be directed to the newly created project which has the file .vscode/mcp
 
 This step will populate the action manifest **ai-plugin.json** with the required functions, MCP server url etc that is needed for actions in an agent.
 
-<cc-end-step lab="ica1" exercise="1" step="1" />
+<cc-end-step lab="ica2" exercise="1" step="1" />
 
 ### Step 2: Understand the Action manifest update from previous step
 
@@ -119,7 +119,7 @@ Open `appPackage/ai-plugin.json` and examine the structure with your chosen tool
 ```
 
 You now have a basic Declarative Agent that is connected to your MCP Server with 10 tools ready for use.
-<cc-end-step lab="ica1" exercise="1" step="2" />
+<cc-end-step lab="ica2" exercise="1" step="2" />
 
 ---
 
@@ -163,7 +163,7 @@ Replace the content of `appPackage/declarativeAgent.json` with Zava's configurat
 }
 ```
 
-<cc-end-step lab="ica1" exercise="2" step="1" />
+<cc-end-step lab="ica2" exercise="2" step="1" />
 
 ### Step 2: Create Detailed Agent Instructions
 
@@ -233,7 +233,7 @@ You are an intelligent insurance claims management assistant with access to the 
 - Provide clear explanations for complex procedures
 - Always prioritize customer service and regulatory compliance
 ```
-<cc-end-step lab="ica1" exercise="2" step="2" />
+<cc-end-step lab="ica2" exercise="2" step="2" />
 
 ### Step 3: Update the Teams App Manifest
 
@@ -282,7 +282,7 @@ Open `appPackage/manifest.json` and update it with Zava's branding:
 ```
 
 Your agent now has a clear identity as Zava's claims assistant with comprehensive instructions.
-<cc-end-step lab="ica1" exercise="2" step="3" />
+<cc-end-step lab="ica2" exercise="2" step="3" />
 
 ---
 
@@ -300,7 +300,7 @@ Before testing, make sure your MCP server from previous lab is still running:
 3. Verify MCP server is running: `npm run start:mcp-http`
 4. Test the health endpoint: `curl <devtunnel url>/health`
 
-<cc-end-step lab="ica1" exercise="3" step="1" />
+<cc-end-step lab="ica2" exercise="3" step="1" />
 
 ### Step 2: Provision the Agent
 
@@ -311,7 +311,7 @@ In VS Code with your `zava-claims-agent` project open:
 3. Select **"dev"** environment when prompted
 4. Wait for provisioning to complete - this creates and uploads the agent package
 
-<cc-end-step lab="ica1" exercise="3" step="2" />
+<cc-end-step lab="ica2" exercise="3" step="2" />
 
 ### Step 3: Test in Microsoft 365 Copilot
 
@@ -322,7 +322,7 @@ In VS Code with your `zava-claims-agent` project open:
    - "Find all inspections for claim number CN202504991"
    - "Show me all high-priority claims and their inspection status"
 
-  <cc-end-step lab="ica1" exercise="3" step="3" />
+  <cc-end-step lab="ica2" exercise="3" step="3" />
 
 ### Step 4: Test Natural Language Queries
 
@@ -341,7 +341,7 @@ Try these natural language queries to test the agent's capabilities:
 ```
 
 Your agent should successfully respond to natural language queries and interact with the MCP server data.
-<cc-end-step lab="ica1" exercise="3" step="4" />
+<cc-end-step lab="ica2" exercise="3" step="4" />
 
 ---
 
@@ -356,7 +356,7 @@ Create a new directory structure:
 ```bash
 mkdir -p appPackage/adaptiveCards
 ```
-<cc-end-step lab="ica1" exercise="4" step="1" />
+<cc-end-step lab="ica2" exercise="4" step="1" />
 
 ### Step 2: Create Claim Details Card Template
 
@@ -480,7 +480,7 @@ Copy paste the below content to the new file  `appPackage/adaptiveCards/claim.js
   ]
 }
 ```
-<cc-end-step lab="ica1" exercise="4" step="2" />
+<cc-end-step lab="ica2" exercise="4" step="2" />
 
 ### Step 3: Create Inspection Summary Card
 
@@ -590,7 +590,7 @@ Similarly create `appPackage/adaptiveCards/inspection.json` and paste below cont
 
 ```
 
-<cc-end-step lab="ica1" exercise="4" step="3" />
+<cc-end-step lab="ica2" exercise="4" step="3" />
 
 ### Step 4: Create Contractor Information Card
 
@@ -688,7 +688,7 @@ And do the same for `appPackage/adaptiveCards/contractor.json`:
 ```
 
 Your agent now has rich adaptive card templates for displaying claims, inspections, and contractor information.
-<cc-end-step lab="ica1" exercise="4" step="4" />
+<cc-end-step lab="ica2" exercise="4" step="4" />
 
 ---
 
@@ -701,7 +701,7 @@ Provision your enhanced agent and test all the integrated capabilities with the 
 1. In the Agents Toolkit panel, click **"Provision"** again to update your agent with the new adaptive cards
 2. Wait for it to complete
 
-<cc-end-step lab="ica1" exercise="5" step="1" />
+<cc-end-step lab="ica2" exercise="5" step="1" />
 
 ### Step 2: Test Complete Workflows
 
@@ -734,7 +734,7 @@ Test these end-to-end workflows in Microsoft 365 Copilot:
 
 Your complete Zava Claims Agent is now operational with full MCP server integration and rich cards.
 
-<cc-end-step lab="ica1" exercise="5" step="2" />
+<cc-end-step lab="ica2" exercise="5" step="2" />
 
 ---
 

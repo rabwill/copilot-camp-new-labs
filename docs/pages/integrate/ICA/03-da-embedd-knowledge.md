@@ -86,7 +86,7 @@ In this exercise, you'll use the Microsoft 365 Agents Toolkit to create a new De
 
 This will create the new agent and open up the project in a new VS Code window.
 
-  <cc-end-step lab="ica1" exercise="1" step="1" />
+  <cc-end-step lab="ica3" exercise="1" step="1" />
 
 ### Step 2: Understand how to embedd files 
 
@@ -94,7 +94,7 @@ Navigate to the `appPackage` folder and explore its contents. You'll recognize f
 
 The key addition you'll notice is the `EmbeddedKnowledge` folder. This is where you'll store Zava's contractor pricing data files that will be embedded directly into your agent, enabling instant access to pricing intelligence without requiring live database queries.
 
-  <cc-end-step lab="ica1" exercise="1" step="2" />
+  <cc-end-step lab="ica3" exercise="1" step="2" />
 
 ## Exercise 2: Configure the Agent for Zava's contractor procurement knowledge
 
@@ -107,7 +107,7 @@ The project should look like belwo after you have copied the files.
 
 ![Embedd knowledge](../../../assets/images/integrate/ICA/images/embedd.png)
 
-  <cc-end-step lab="ica1" exercise="2" step="1" />
+  <cc-end-step lab="ica3" exercise="2" step="1" />
 
 ### Step 2: Update Agent Identity and Description
 
@@ -168,7 +168,7 @@ Replace the content of `appPackage/declarativeAgent.json` with below configurati
     ]
 }
 ```
-  <cc-end-step lab="ica1" exercise="2" step="2" />
+  <cc-end-step lab="ica3" exercise="2" step="2" />
 
 ### Step 3: Create Detailed Agent Instructions
 
@@ -221,7 +221,7 @@ When answering queries:
 4. Offer comparative analysis when multiple options exist
 5. Include any relevant guidelines or considerations from inspection standards
 ```
-  <cc-end-step lab="ica1" exercise="2" step="3" />
+  <cc-end-step lab="ica3" exercise="2" step="3" />
 
 ### Step 4: Update the Teams App Manifest
 
@@ -269,7 +269,7 @@ Open `appPackage/manifest.json` and update it with Zava's branding:
 }
 ```
 
-  <cc-end-step lab="ica1" exercise="2" step="4" />
+  <cc-end-step lab="ica3" exercise="2" step="4" />
 
 ## Exercise 3: Test the Agent Integration
 
@@ -285,7 +285,7 @@ In VS Code with your project open:
 3. Select **"dev"** environment when prompted
 4. Wait for provisioning to complete - this creates and uploads the agent package
 
-<cc-end-step lab="ica1" exercise="3" step="1" />
+<cc-end-step lab="ica3" exercise="3" step="1" />
 
 ### Step 2: Test in Microsoft 365 Copilot
 
@@ -298,7 +298,7 @@ In VS Code with your project open:
 
    ![Embedd knowledge in Copilot](../../../assets/images/integrate/ICA/images/ek.png)
 
-  <cc-end-step lab="ica1" exercise="3" step="2" />
+  <cc-end-step lab="ica3" exercise="3" step="2" />
 
   ---
 
